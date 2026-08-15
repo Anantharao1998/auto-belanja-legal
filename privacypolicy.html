@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Belanja — Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --fg-secondary: #4a4a4a;
+    --border: #e2e2e2;
+    --accent: #6366f1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f0f14;
+      --fg: #f2f2f2;
+      --fg-secondary: #b8b8c0;
+      --border: #2a2a33;
+      --accent: #818cf8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 1.75rem;
+    margin: 0 0 4px;
+  }
+  .updated {
+    color: var(--fg-secondary);
+    font-size: 0.9rem;
+    margin: 0 0 32px;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 32px 0 8px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+  }
+  p {
+    color: var(--fg-secondary);
+    margin: 0 0 12px;
+  }
+  ul {
+    margin: 0 0 12px;
+    padding-left: 20px;
+    color: var(--fg-secondary);
+  }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .overview {
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 8px;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--fg-secondary);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 5 July 2026 &middot; Applies to both <strong>Auto Belanja</strong> and <strong>Auto Belanja Pro</strong></p>
+
+  <div class="overview">
+    <p style="margin:0">Auto Belanja ("the App", "we", "our") is an expense-tracking app built to help you record and understand your spending. This Privacy Policy explains what data the App handles, how it is used, and the choices you have. The short version: <strong>the App works entirely on your device.</strong> It has no servers, no user accounts, and no internet connection of its own — everything you enter or that the App detects is stored locally on your phone and is never transmitted to us or to any third party.</p>
+  </div>
+
+  <h2>1. Data the App stores on your device</h2>
+  <p>All data below is stored only in the App's local, on-device database. None of it leaves your device unless you personally choose to export, back up, or share it (see Section 4).</p>
+  <ul>
+    <li>Transactions — amount, category, merchant/description, account, date, notes, and tags you add or that are detected from a notification.</li>
+    <li>Accounts, categories, budgets, savings goals, and recurring bills you create.</li>
+    <li>Transfers you record between your own accounts.</li>
+    <li>Your profile details (e.g. display name, avatar image, preferred currency) if you choose to set them.</li>
+    <li>A PIN and/or biometric preference, if you turn on app-lock — the PIN itself is stored locally and biometric verification is handled by your device's operating system; the App never sees your fingerprint or face data.</li>
+    <li>A local log of notifications the App has processed, and a queue of auto-detected entries awaiting your review.</li>
+    <li>App preferences such as theme, currency, and which apps you've chosen to listen to for auto-detection.</li>
+  </ul>
+
+  <h2>2. Notification access</h2>
+  <p>To automatically detect payments (for example, a bank debit or an e-wallet top-up), the App can request Notification Access, an Android system permission. If you grant it, the App reads the text of notifications posted by the specific apps you choose on the "Listened Apps" screen — nothing else.</p>
+  <p>This processing happens entirely on your device: the App parses the notification text locally to guess an amount, merchant, and whether it looks like income or an expense, and stores the result in your local transaction/review queue. Notification content is never sent off your device, is never seen by us, and is never used for advertising. You can review, edit, or dismiss anything the App detects before it becomes a real transaction, and you can revoke Notification Access at any time from your device's Settings or from the App's "Listened Apps" screen.</p>
+
+  <h2>3. Other device permissions</h2>
+  <p>The App may also request:</p>
+  <ul>
+    <li>Post Notifications — to show you local reminders (for example, a savings-goal reminder) that the App schedules on your own device.</li>
+    <li>Biometric / Use Biometric — only if you enable app-lock with fingerprint or face unlock; verification is performed by your device's OS, not by the App.</li>
+    <li>Ignore battery optimizations — optional, and only if you accept the prompt on the "Listened Apps" screen. Without it, your device's power management can shut down the notification listener in the background, which silently loses payments it would otherwise have recorded. It grants no access to your data; the App remains fully usable if you decline.</li>
+    <li>Photo/gallery access — only if you choose to set a profile picture.</li>
+    <li>Storage access — only when you choose to export or back up your data, or restore a backup file, so the App can read or write that file on your device.</li>
+  </ul>
+
+  <h2>4. Exporting, backing up, and sharing your data</h2>
+  <p>The App lets you export your records or create a backup file. These files are written to your own device's storage. If you then choose to share that file (for example, via email, cloud storage, or a messaging app), that sharing is your own action using your device's share sheet — the App itself does not upload anything anywhere.</p>
+
+  <h2>5. No accounts, no analytics servers, no ads</h2>
+  <p>The App does not require you to create an account, sign in, or provide any personal information to use it. It does not integrate third-party analytics SDKs, advertising SDKs, or crash-reporting services that transmit data off your device. Any usage statistics the App keeps for its own internal features (for example, counting how many transactions you've auto-tracked this month) are stored locally and are never transmitted anywhere.</p>
+
+  <h2>6. Data retention and deletion</h2>
+  <p>Your data stays on your device for as long as the App is installed, or until you delete it yourself. The "Delete &amp; Reset" screen lets you permanently delete specific categories of data or everything at once. Uninstalling the App removes its local database entirely, subject to your device's own OS behaviour (for example, Android may keep a backup of app data separately if you have Android backups enabled at the OS level — that is controlled by your device settings, not by the App).</p>
+
+  <h2>7. Children's privacy</h2>
+  <p>The App is a general-purpose personal finance tool and is not directed at children under 13. We do not knowingly collect any data from children, and since the App collects no data from anyone in the first place, this is inherently the case.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If this policy changes — for example, because a future version of the App adds a new feature that changes how data is handled — we will update the "Last updated" date above and, where the change is significant, note it within the App.</p>
+
+  <h2>9. Contact</h2>
+  <p>If you have questions about this Privacy Policy or how the App handles data on your device, please contact the developer through the App's listing on the store you downloaded it from.</p>
+
+  <footer>
+    <p>This page mirrors the Privacy Policy shown inside the Auto Belanja / Auto Belanja Pro app (More &rarr; Privacy Policy). If the two ever differ, the in-app version is out of date and should be updated to match this one.</p>
+  </footer>
+</main>
+</body>
+</html>

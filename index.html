@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Belanja</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --fg-secondary: #4a4a4a;
+    --border: #e2e2e2;
+    --accent: #6366f1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f0f14;
+      --fg: #f2f2f2;
+      --fg-secondary: #b8b8c0;
+      --border: #2a2a33;
+      --accent: #818cf8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 480px;
+    padding: 24px;
+    text-align: center;
+  }
+  h1 { margin-bottom: 4px; }
+  p.tagline { color: var(--fg-secondary); margin-top: 0; }
+  .links {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 24px;
+  }
+  a.card {
+    display: block;
+    padding: 14px 20px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--fg);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  a.card:hover { border-color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Auto Belanja</h1>
+  <p class="tagline">Expense tracking that reads your bank/e-wallet notifications on-device — nothing ever leaves your phone.</p>
+  <div class="links">
+    <a class="card" href="privacy-policy.html">Privacy Policy</a>
+    <a class="card" href="terms-conditions.html">Terms &amp; Conditions</a>
+  </div>
+</main>
+</body>
+</html>
